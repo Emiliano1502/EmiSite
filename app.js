@@ -29,6 +29,7 @@ if (printButton) printButton.addEventListener("click", () => window.print());
   };
 
   const ns = "http://www.w3.org/2000/svg";
+  // El primer punto (la semilla, esquina inferior izquierda) es la entrada al archivo personal
   const circles = lcgPairs.map(([u, v]) => {
     const c = document.createElementNS(ns, "circle");
     c.setAttribute("r", "2.1");
@@ -53,6 +54,7 @@ if (printButton) printButton.addEventListener("click", () => window.print());
     draw(showingLcg ? lcgPairs : randomPairs());
     capLcg.hidden = !showingLcg;
     capRand.hidden = showingLcg;
+    toggle.closest("figure").classList.toggle("random", !showingLcg);
     toggle.textContent = showingLcg ? "Comparar con Math.random()" : "Volver al generador congruencial";
   });
 })();
