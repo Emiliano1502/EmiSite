@@ -103,8 +103,9 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
   color:var(--muted);font-size:.875rem;
 }
 .foot p{margin:0}
-.portal{color:var(--muted);text-decoration:none}
-.portal:hover{color:var(--ink)}
+#semilla{cursor:default}
+#semilla circle{fill:transparent;transition:none}
+.lattice.random #semilla{display:none}
 
 /* Tabletas y móviles */
 @media (max-width:860px){
@@ -131,7 +132,7 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
   @page{margin:16mm 16mm}
   :root{--date-col:7rem}
   body{font-size:10pt;line-height:1.45}
-  .top nav,.hero-links li:last-child,.lattice,.portal,#ponencias .entry p:last-child{display:none}
+  .top nav,.hero-links li:last-child,.lattice,#ponencias .entry p:last-child{display:none}
   .top{padding:0 0 4mm}
   .top-name{display:none}
   main,.foot{padding:0}

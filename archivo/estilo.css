@@ -1,0 +1,22 @@
+/* EMI'S WORLD :: estilo.css  (CSS1 + extras de Internet Explorer 5.5) */
+
+body {
+  scrollbar-face-color: #0000AA;
+  scrollbar-arrow-color: #FFFF66;
+  scrollbar-track-color: #000066;
+  scrollbar-shadow-color: #000033;
+  scrollbar-highlight-color: #6699FF;
+  scrollbar-3dlight-color: #99CCFF;
+  scrollbar-darkshadow-color: #000000;
+}
+
+a:hover { color: #99FF66; }
+a.titulo { color: #99FF66; text-decoration: none; }
+a.titulo:hover { color: #FFFF66; text-decoration: underline; }
+
+input, textarea {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  background-color: #FFFFCC;
+  color: #000066;
+}

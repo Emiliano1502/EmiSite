@@ -1,0 +1,155 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=800">
+<meta name="robots" content="noindex, nofollow">
+<title>EMI'S WORLD :: Escribir entrada</title>
+<link rel="stylesheet" type="text/css" href="estilo.css">
+<script language="JavaScript" type="text/javascript" src="entradas.js"></script>
+<script language="JavaScript" type="text/javascript" src="comun.js"></script>
+<script language="JavaScript" type="text/javascript" src="bitacora.js"></script>
+</head>
+<body background="img/olas.gif" bgcolor="#1C3FB0" text="#FFFFFF" link="#FFFF66" vlink="#FFCC66" alink="#99FF66" topmargin="12" leftmargin="0" marginwidth="0" marginheight="12">
+<center>
+
+<!-- ======== TITULO ======== -->
+<table width="760" cellpadding="4" cellspacing="0" border="0" bgcolor="#000000"><tr><td>
+<table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#0A1F7A" background="img/panel.gif"><tr>
+<td width="130" align="center"><img src="img/vaporeon.gif" width="110" height="110" alt="Vaporeon"></td>
+<td align="center">
+<font face="Times New Roman" size="7" color="#99FF66"><b>EMI'S WORLD</b></font><br>
+<img src="img/destello.gif" width="22" height="22" alt="">
+<font face="Times New Roman" size="4" color="#FFFFFF"><i>matem&aacute;ticas, p&iacute;xeles y otras obsesiones</i></font>
+<img src="img/destello.gif" width="22" height="22" alt="">
+</td>
+<td width="130" align="center"><img src="img/azumarill.gif" width="100" height="100" alt="Azumarill"></td>
+</tr></table>
+</td></tr></table>
+
+<br>
+
+<!-- ======== MARQUESINA ======== -->
+<table width="760" cellpadding="4" cellspacing="0" border="0" bgcolor="#000000"><tr><td>
+<table width="100%" cellpadding="6" cellspacing="0" border="0" bgcolor="#0000AA" background="img/cuadros.gif"><tr><td>
+<marquee scrollamount="3" behavior="scroll"><font face="Times New Roman" size="4" color="#FFFF66"><b>
+&iexcl;Bienvenido a EMI'S WORLD! &nbsp;&nbsp;*&nbsp;&nbsp; Agrega esta p&aacute;gina a tus Favoritos &nbsp;&nbsp;*&nbsp;&nbsp; Nuevas entradas en la bit&aacute;cora &nbsp;&nbsp;*&nbsp;&nbsp; &iexcl;Firma mi libro de visitas! &nbsp;&nbsp;*&nbsp;&nbsp; Tipo Agua por siempre
+</b></font></marquee>
+</td></tr></table>
+</td></tr></table>
+
+<br>
+
+<!-- ======== CUERPO: 3 COLUMNAS ======== -->
+<table width="760" cellpadding="0" cellspacing="0" border="0"><tr valign="top">
+
+<!-- menu -->
+<td width="170">
+<table width="170" cellpadding="3" cellspacing="0" border="0" bgcolor="#000000"><tr><td>
+<table width="100%" cellpadding="4" cellspacing="0" border="0" bgcolor="#0000AA" background="img/cuadros.gif"><tr><td>
+<script language="JavaScript" type="text/javascript">escribirMenu("escribir.html");</script>
+</td></tr></table>
+</td></tr></table>
+</td>
+
+<td width="10"><img src="img/nada.gif" width="10" height="1" alt=""></td>
+
+<!-- contenido -->
+<td width="400">
+<table width="400" cellpadding="3" cellspacing="0" border="0" bgcolor="#000000"><tr><td>
+<table width="100%" cellpadding="8" cellspacing="0" border="0" bgcolor="#0A1F7A" background="img/panel.gif"><tr><td>
+<font face="Times New Roman" size="6" color="#99FF66"><b>Escribir entrada</b></font><br>
+<p><font face="Verdana, Arial" size="2" color="#FFFFFF">Llena el formulario y pulsa <b>Generar c&oacute;digo</b>. Copia lo que aparezca abajo y p&eacute;galo en <b>archivo/entradas.js</b>, justo debajo de la l&iacute;nea <font color="#FFFF66">===== PEGA AQUI =====</font>. Luego haz commit y push.</font></p>
+<center><img src="img/separador.gif" width="370" height="12" alt=""></center>
+<form name="nueva" action="#" onsubmit="return false;">
+<table cellpadding="4" cellspacing="0" border="0" width="100%">
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>T&iacute;tulo</b></font><br><input type="text" name="titulo" size="40"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Fecha</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(a&ntilde;o-mes-d&iacute;a)</font><br><input type="text" name="fecha" size="12"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>&Aacute;nimo</b></font><br><input type="text" name="animo" size="25"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Escuchando</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(opcional)</font><br><input type="text" name="escuchando" size="40"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Texto</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(deja una l&iacute;nea en blanco para empezar otro p&aacute;rrafo)</font><br><textarea name="texto" rows="10" cols="44" wrap="virtual"></textarea></td></tr>
+<tr><td align="center"><input type="button" value="Vista previa" onclick="vistaPrevia();"> <input type="button" value="Generar c&oacute;digo" onclick="generar();"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>C&oacute;digo para entradas.js</b></font><br><textarea name="salida" rows="10" cols="44" wrap="off" onfocus="this.select();"></textarea></td></tr>
+</table>
+</form>
+<div id="previa"></div>
+<script language="JavaScript" type="text/javascript">
+function dosCifras(n) { return (n < 10 ? '0' : '') + n; }
+var hoy = new Date();
+document.nueva.fecha.value = hoy.getFullYear() + '-' + dosCifras(hoy.getMonth() + 1) + '-' + dosCifras(hoy.getDate());
+
+function sinEspacios(s) { return s.replace(/^\s+|\s+$/g, ''); }
+function paraJS(s) { return s.replace(/\\/g, '\\\\').replace(/"/g, '\\"'); }
+function aParrafos(s) {
+  s = s.replace(/\r/g, '');
+  var bloques = s.split(/\n\s*\n/);
+  var h = '';
+  for (var i = 0; i < bloques.length; i++) {
+    var b = sinEspacios(bloques[i]);
+    if (b) h += '<p>' + b.replace(/\n/g, '<br>') + '</p>';
+  }
+  return h;
+}
+function leerFormulario() {
+  var f = document.nueva;
+  var e = {
+    titulo: sinEspacios(f.titulo.value),
+    fecha: sinEspacios(f.fecha.value),
+    animo: sinEspacios(f.animo.value),
+    escuchando: sinEspacios(f.escuchando.value),
+    texto: aParrafos(f.texto.value)
+  };
+  if (!e.titulo || !e.texto) { alert('Falta el titulo o el texto.'); return null; }
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(e.fecha)) { alert('Escribe la fecha como 2026-12-10.'); return null; }
+  if (!e.animo) e.animo = 'Normal';
+  e.id = e.fecha + '-' + dosCifras(hoy.getHours()) + dosCifras(hoy.getMinutes());
+  return e;
+}
+function vistaPrevia() {
+  var e = leerFormulario();
+  if (e) document.getElementById('previa').innerHTML = '<br>' + htmlEntrada(e, true);
+}
+function generar() {
+  var e = leerFormulario();
+  if (!e) return;
+  var c = 'entrada({\n';
+  c += '  id: "' + e.id + '",\n';
+  c += '  fecha: "' + e.fecha + '",\n';
+  c += '  titulo: "' + paraJS(e.titulo) + '",\n';
+  c += '  animo: "' + paraJS(e.animo) + '",\n';
+  c += '  escuchando: "' + paraJS(e.escuchando) + '",\n';
+  c += '  texto: "' + paraJS(e.texto) + '"\n';
+  c += '});\n';
+  document.nueva.salida.value = c;
+  document.nueva.salida.focus();
+  document.nueva.salida.select();
+}
+</script>
+
+</td></tr></table>
+</td></tr></table>
+</td>
+
+<td width="10"><img src="img/nada.gif" width="10" height="1" alt=""></td>
+
+<!-- columna derecha -->
+<td width="170">
+<table width="170" cellpadding="3" cellspacing="0" border="0" bgcolor="#000000"><tr><td>
+<table width="100%" cellpadding="4" cellspacing="0" border="0" bgcolor="#0000AA" background="img/cuadros.gif"><tr><td>
+<script language="JavaScript" type="text/javascript">escribirLateral();</script>
+</td></tr></table>
+</td></tr></table>
+</td>
+
+</tr></table>
+
+<br>
+
+<!-- ======== PIE ======== -->
+<table width="760" cellpadding="8" cellspacing="0" border="0"><tr><td align="center">
+<script language="JavaScript" type="text/javascript">escribirPie();</script>
+</td></tr></table>
+
+</center>
+</body>
+</html>

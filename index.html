@@ -45,6 +45,7 @@
         <desc id="plot-desc">Gráfica de dispersión de 256 pares consecutivos de números generados por computadora.</desc>
         <rect class="frame" x="0.5" y="0.5" width="299" height="299"/>
         <g id="points"></g>
+        <a id="semilla" href="archivo/inicio.html" tabindex="-1" aria-hidden="true"><circle cx="8" cy="290.8" r="11" fill="transparent"/></a>
       </svg>
       <figcaption>
         <p id="caption-lcg">Cada punto es un par consecutivo (<var>x<sub>n</sub></var>, <var>x<sub>n+1</sub></var>) del generador <var>x<sub>n+1</sub></var> = (9<var>x<sub>n</sub></var> + 1) mod 256. Parecen aleatorios uno por uno, pero juntos caen sobre unas cuantas rectas. De esos límites trató mi ponencia en la FES Acatlán.</p>
@@ -153,7 +154,6 @@
 
 <footer class="foot">
   <p>Emiliano Ruiz García, 2026</p>
-  <a class="portal" href="archivo/inicio.html" title="Abrir archivo 04">[ .04 ]</a>
 </footer>
 
 <script src="app.js"></script>
