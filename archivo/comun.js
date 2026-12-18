@@ -33,6 +33,7 @@ var PAGINAS = [
   ['inicio.html',   'Inicio'],
   ['bitacora.html', 'Bit&aacute;cora'],
   ['sobre-mi.html', 'Sobre m&iacute;'],
+  ['marill.html',   'Shrine Marill'],
   ['visitas.html',  'Libro de visitas']
 ];
 
@@ -84,6 +85,11 @@ function escribirLateral() {
   h += '</font></td></tr>';
   h += '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Times New Roman" size="4" color="#99FF66"><b>Mi equipo</b></font></td></tr>';
   h += '<tr><td align="center"><font face="Verdana, Arial" size="2" color="#FFFFFF">Vaporeon<br>Azumarill<br>Marill</font></td></tr>';
+  h += '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Times New Roman" size="4" color="#99FF66"><b>M&uacute;sica</b></font><br>';
+  h += '<font face="Verdana, Arial" size="1" color="#FFFFFF">Parque Nacional<br>(Pok&eacute;mon HeartGold y SoulSilver)</font><br>';
+  h += '<audio id="musica" src="musica/parque-nacional.mp3" loop preload="none"></audio>';
+  h += '<font face="Verdana, Arial" size="2"><b><a href="javascript:alternarMusica()" id="boton-musica">[ Tocar ]</a></b></font><br>';
+  h += '<font face="Verdana, Arial" size="1"><a href="musica/parque-nacional.mid">bajar el MIDI</a></font></td></tr>';
   h += '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Verdana, Arial" size="1" color="#CCDDFF">Ponme en tu p&aacute;gina:</font><br>';
   h += '<img src="img/boton-emi.gif" width="88" height="31" alt="EMI\'S WORLD"><br><br>';
   h += '<img src="img/boton-html.gif" width="88" height="31" alt="HTML 4.01 hecho a mano"><br>';
@@ -91,7 +97,51 @@ function escribirLateral() {
   h += '<img src="img/boton-800.gif" width="88" height="31" alt="Mejor visto a 800x600"></td></tr>';
   h += '</table>';
   document.write(h);
+  seguirMusica();
 }
+
+/* ---------- Musica ----------
+   Los navegadores de hoy no tocan MIDI ni dejan sonar nada sin un clic,
+   asi que suena un MP3 sacado del MIDI. Si ya estaba sonando, al cambiar
+   de pagina sigue desde el mismo segundo (si el navegador lo permite). */
+function ponerTextoMusica(sonando) {
+  document.getElementById('boton-musica').innerHTML = sonando ? '[ Pausa ]' : '[ Tocar ]';
+}
+
+function tocarMusica() {
+  var a = document.getElementById('musica');
+  var p = a.play();
+  ponerTextoMusica(true);
+  if (p && p.then) p.then(null, function () { ponerTextoMusica(false); });
+}
+
+function alternarMusica() {
+  var a = document.getElementById('musica');
+  if (a.paused) {
+    tocarMusica();
+    document.cookie = 'emiMusica=si; path=/';
+  } else {
+    a.pause();
+    ponerTextoMusica(false);
+    document.cookie = 'emiMusica=no; path=/';
+  }
+}
+
+function seguirMusica() {
+  var a = document.getElementById('musica');
+  if (!a || !a.play || leerCookie('emiMusica') != 'si') return;
+  var seg = parseFloat(leerCookie('emiMusicaSeg'));
+  a.preload = 'auto';
+  if (!isNaN(seg)) {
+    a.onloadedmetadata = function () { a.currentTime = seg; };
+  }
+  tocarMusica();
+}
+
+window.onbeforeunload = function () {
+  var a = document.getElementById('musica');
+  if (a && !a.paused) document.cookie = 'emiMusicaSeg=' + Math.floor(a.currentTime) + '; path=/';
+};
 
 /* ---------- Pie ---------- */
 function escribirPie() {
