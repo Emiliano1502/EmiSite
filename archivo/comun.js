@@ -20,6 +20,8 @@ function guardarCookie(nombre, valor) {
   document.cookie = nombre + '=' + escape(valor) + '; expires=' + vence.toGMTString() + '; path=/';
 }
 
+document.write('<link rel="alternate" type="application/rss+xml" title="EMI\'S WORLD" href="rss.xml">');
+
 var visitas = parseInt(leerCookie('emiVisitas'), 10);
 if (isNaN(visitas)) visitas = 0;
 if (location.pathname.indexOf('inicio.html') != -1 && leerCookie('emiSesion') != 'si') {
@@ -31,9 +33,9 @@ if (location.pathname.indexOf('inicio.html') != -1 && leerCookie('emiSesion') !=
 /* ---------- Menu de la izquierda ---------- */
 var PAGINAS = [
   ['inicio.html',   'Inicio'],
-  ['bitacora.html', 'Bit&aacute;cora'],
+  ['bitacora.html', 'Diario'],
   ['sobre-mi.html', 'Sobre m&iacute;'],
-  ['marill.html',   'Shrine Marill'],
+  ['marill.html',   'Mi Pok&eacute;mon favorito'],
   ['visitas.html',  'Libro de visitas']
 ];
 
@@ -73,16 +75,14 @@ function numeroEnGifs(n, cifras) {
 function escribirLateral() {
   var h = '';
   h += '<table width="100%" cellpadding="5" cellspacing="0" border="0">';
-  h += '<tr><td align="center"><font face="Times New Roman" size="4" color="#99FF66"><b>Webmaster</b></font></td></tr>';
+  h += '<tr><td align="center"><font face="Times New Roman" size="4" color="#99FF66"><b>Owner</b></font></td></tr>';
   h += '<tr><td align="center"><img src="img/marill.gif" width="90" height="90" alt="Marill"></td></tr>';
   h += '<tr><td><font face="Verdana, Arial" size="2" color="#FFFFFF">';
   h += '<b><font color="#FFFF66">Nombre:</font></b> Emi<br>';
   h += '<b><font color="#FFFF66">Desde:</font></b> M&eacute;xico<br>';
   h += '<b><font color="#FFFF66">Tipo favorito:</font></b> Agua<br>';
-  if (typeof ENTRADAS != 'undefined' && ENTRADAS.length > 0) {
-    h += '<b><font color="#FFFF66">&Aacute;nimo:</font></b> ' + ENTRADAS[0].animo + '<br>';
-  }
   h += '</font></td></tr>';
+  h += htmlAhoraMismo();
   h += '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Times New Roman" size="4" color="#99FF66"><b>Mi equipo</b></font></td></tr>';
   h += '<tr><td align="center"><font face="Verdana, Arial" size="2" color="#FFFFFF">Vaporeon<br>Azumarill<br>Marill</font></td></tr>';
   h += '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Times New Roman" size="4" color="#99FF66"><b>M&uacute;sica</b></font><br>';
@@ -93,7 +93,8 @@ function escribirLateral() {
   h += '<img src="img/boton-emi.gif" width="88" height="31" alt="EMI\'S WORLD"><br><br>';
   h += '<img src="img/boton-html.gif" width="88" height="31" alt="HTML 4.01 hecho a mano"><br>';
   h += '<img src="img/boton-blocdenotas.gif" width="88" height="31" alt="Hecho en Bloc de notas"><br>';
-  h += '<img src="img/boton-800.gif" width="88" height="31" alt="Mejor visto a 800x600"></td></tr>';
+  h += '<img src="img/boton-800.gif" width="88" height="31" alt="Mejor visto a 800x600"><br><br>';
+  h += '<a href="rss.xml"><img src="img/boton-xml.gif" width="36" height="14" border="0" alt="XML"></a></td></tr>';
   h += '</table>';
   document.write(h);
   seguirMusica();
@@ -140,6 +141,28 @@ window.onbeforeunload = function () {
   var a = document.getElementById('musica');
   if (a && !a.paused) document.cookie = 'emiMusicaSeg=' + Math.floor(a.currentTime) + '; path=/';
 };
+
+/* ---------- Ahora mismo ----------
+   Para cada campo toma la entrada mas nueva que lo tenga lleno. */
+function ultimoValor(campo) {
+  if (typeof ENTRADAS == 'undefined') return '';
+  for (var i = 0; i < ENTRADAS.length; i++) {
+    if (ENTRADAS[i][campo]) return ENTRADAS[i][campo];
+  }
+  return '';
+}
+
+function htmlAhoraMismo() {
+  var campos = [['jugando', 'Jugando'], ['leyendo', 'Leyendo'], ['escuchando', 'Escuchando']];
+  var filas = '';
+  for (var i = 0; i < campos.length; i++) {
+    var v = ultimoValor(campos[i][0]);
+    if (v) filas += '<b><font color="#FFFF66">' + campos[i][1] + ':</font></b><br>' + v + '<br>';
+  }
+  if (!filas) return '';
+  return '<tr><td align="center"><hr size="2" noshade color="#000033"><font face="Times New Roman" size="4" color="#99FF66"><b>Ahora mismo</b></font></td></tr>' +
+         '<tr><td><font face="Verdana, Arial" size="2" color="#FFFFFF">' + filas + '</font></td></tr>';
+}
 
 /* ---------- Pie ---------- */
 function escribirPie() {

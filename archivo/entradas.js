@@ -1,6 +1,6 @@
 /* ==========================================================
    EMI'S WORLD :: entradas.js
-   Aqui viven todas las entradas de la bitacora.
+   Aqui viven todas las entradas del diario.
 
    COMO PUBLICAR UNA ENTRADA NUEVA
    1. Abre escribir.html, llena el formulario y pulsa
@@ -8,7 +8,13 @@
    2. Copia el bloque que aparece y pegalo JUSTO DEBAJO de la
       linea que dice  ===== PEGA AQUI =====  (la mas nueva va
       siempre hasta arriba).
-   3. Guarda el archivo, haz commit y push. Listo.
+   3. Guarda el archivo y, desde la carpeta EmiSite, corre
+        python3 herramientas/rss.py
+      para actualizar el feed RSS.
+   4. Haz commit y push.
+
+   Campos opcionales: jugando, leyendo, escuchando (salen en
+   "Ahora mismo") y categorias: ["Escuela", "Pokemon"].
 
    Puedes usar HTML dentro de "texto": <b>, <i>, <a href>,
    <img src="img/...">. Las comillas dobles dentro del texto
@@ -21,19 +27,28 @@ function entrada(datos) { ENTRADAS[ENTRADAS.length] = datos; }
 /* ===== PEGA AQUI ===== */
 
 entrada({
+  id: "2026-12-18",
+  fecha: "2026-12-18",
+  titulo: "Finalizaci&oacute;n de la p&aacute;gina",
+  escuchando: "",
+  categorias: ["Este sitio"],
+  texto: "<p>Finalmente acab&eacute; de programar esta p&aacute;gina. Fue muy divertido y creo que seguir&eacute; con ella. S&eacute; que no es nada profesional, pero aun as&iacute; me ha gustado expresarme mejor aqu&iacute;.</p>"
+});
+
+entrada({
   id: "2026-12-10",
   fecha: "2026-12-10",
-  titulo: "Remodelaci&oacute;n total",
-  animo: "Contento",
+  titulo: "Mejora de la p&aacute;gina",
   escuchando: "",
-  texto: "<p>EMI'S WORLD estren&oacute; dise&ntilde;o: fondo de olas, men&uacute; a cuadros, contador de visitas y botones para intercambiar con otras p&aacute;ginas.</p><p>Ahora la bit&aacute;cora tiene su propia p&aacute;gina para escribir entradas, as&iacute; que espero actualizar m&aacute;s seguido.</p>"
+  categorias: ["Este sitio"],
+  texto: "<p>He cambiado muchos elementos gr&aacute;ficos y el dise&ntilde;o. Creo que as&iacute; se ve m&aacute;s bonita y aut&eacute;ntica la p&aacute;gina, y es diferente a tu t&iacute;pica p&aacute;gina hosteada en Vercel con IA.</p>"
 });
 
 entrada({
   id: "2026-11-12",
   fecha: "2026-11-12",
-  titulo: "&iexcl;Hola, internet!",
-  animo: "Curioso",
+  titulo: "&iexcl;Hola!",
   escuchando: "",
-  texto: "<p>Hoy este espacio empieza a tomar forma. Quer&iacute;a una p&aacute;gina que tambi&eacute;n pudiera sentirse personal: con colores intensos, estrellas y ese esp&iacute;ritu de descubrir sitios por pura curiosidad.</p><p>Por ahora, esta es la primera entrada. La siguiente ir&aacute; llegando cuando haya algo nuevo que contar.</p>"
+  categorias: ["Este sitio"],
+  texto: "<p>Esta p&aacute;gina web es un blog personal y un lugar donde puedo comentar, escribir y colocar cosas m&aacute;s personales. No s&eacute; si la estar&eacute; actualizando constantemente, pero siempre tratar&eacute; de mantener este lugar al corriente de m&iacute;.</p>"
 });

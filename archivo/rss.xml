@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="0.91">
+<channel>
+  <title>EMI'S WORLD</title>
+  <link>https://emiliano1502.github.io/EmiSite/archivo/bitacora.html</link>
+  <description>El diario de Emi: matemáticas, tareas y otras cosas :)</description>
+  <language>es-mx</language>
+  <item>
+    <title>Finalización de la página</title>
+    <link>https://emiliano1502.github.io/EmiSite/archivo/bitacora.html?e=2026-12-18</link>
+    <description>Finalmente acabé de programar esta página. Fue muy divertido y creo que seguiré con ella. Sé que no es nada profesional, pero aun así me ha gustado expresarme mejor aquí.</description>
+  </item>
+  <item>
+    <title>Mejora de la página</title>
+    <link>https://emiliano1502.github.io/EmiSite/archivo/bitacora.html?e=2026-12-10</link>
+    <description>He cambiado muchos elementos gráficos y el diseño. Creo que así se ve más bonita y auténtica la página, y es diferente a tu típica página hosteada en Vercel con IA.</description>
+  </item>
+  <item>
+    <title>¡Hola!</title>
+    <link>https://emiliano1502.github.io/EmiSite/archivo/bitacora.html?e=2026-11-12</link>
+    <description>Esta página web es un blog personal y un lugar donde puedo comentar, escribir y colocar cosas más personales. No sé si la estaré actualizando constantemente, pero siempre trataré de mantener este lugar al corriente de mí.</description>
+  </item>
+</channel>
+</rss>
