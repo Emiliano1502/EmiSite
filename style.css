@@ -88,6 +88,16 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
 .entry li{margin:.25em 0}
 .entry li::marker{color:var(--muted)}
 
+.table-wrap{max-width:calc(var(--measure) + 6ch);margin:1.2em 0;overflow-x:auto}
+.results{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.35}
+.results caption{text-align:left;color:var(--muted);padding-bottom:.5em}
+.results th,.results td{padding:.45em .9em .45em 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.results thead th{border-bottom:1px solid var(--ink);font-weight:650;text-align:right}
+.results thead th:first-child,.results tbody th{text-align:left;font-weight:400}
+.results tbody th{white-space:nowrap}
+.results td{text-align:right;white-space:nowrap}
+.results tbody tr:last-child th{font-weight:650}
+
 
 .skills{margin:0;display:grid;gap:18px}
 .skills div{display:grid;grid-template-columns:13rem minmax(0,1fr);gap:0 24px;max-width:calc(var(--measure) + 13rem)}
@@ -119,7 +129,7 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
   .top nav{gap:16px;order:1;flex-basis:100%;margin-left:0}
   .top .lang{margin-left:auto}
   .block > h2,.block > :not(h2){margin-left:0}
-  .entry{grid-template-columns:1fr}
+  .entry{grid-template-columns:minmax(0,1fr)}
   .when{text-align:left;line-height:1.5}
   .skills div{grid-template-columns:1fr}
 }
@@ -131,27 +141,31 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
 
 /* Impresión: el sitio se imprime como CV de una o dos páginas */
 @media print{
-  @page{margin:16mm 16mm}
+  @page{margin:12mm 15mm}
   :root{--date-col:7rem}
-  body{font-size:10pt;line-height:1.45}
+  body{font-size:10pt;line-height:1.35}
   .top nav,.top .lang,.hero-links li:last-child,.lattice,#ponencias .entry p:last-child,#talks .entry p:last-child{display:none}
-  .top{padding:0 0 4mm}
-  .top-name{display:none}
+  .top{display:none}
   main,.foot{padding:0}
-  .hero{display:block;padding:0 0 6mm}
+  .hero{display:block;padding:0 0 4mm}
   .hero h1{font-size:26pt;max-width:none;margin-bottom:3mm}
   .lede{font-size:10.5pt}
   .hero-links{margin-top:3mm}
   a{color:var(--ink);text-decoration:none}
-  .block{padding:4mm 0 5mm;border-top-width:1pt}
-  .block > h2{margin-bottom:3mm}
+  .block{padding:3mm 0 4mm;border-top-width:1pt}
+  .block > h2{margin-bottom:3mm;break-after:avoid}
   .entry{break-inside:avoid}
-  .entries{gap:4mm}
+  .entries{gap:3mm}
   .entry h3{font-size:11pt}
   .hero-links{display:none}
   .contact > div > p:first-child{display:none}
   .contact .mail{font-size:11pt}
   .skills div{grid-template-columns:10rem minmax(0,1fr)}
-  .block{break-inside:avoid}
+  #proyectos .entry,#projects .entry{break-inside:auto}
+  .table-wrap{margin:2mm 0;overflow:visible;break-inside:avoid}
+  .results{font-size:8.5pt;line-height:1.25}
+  .results th,.results td{padding:1mm 4mm 1mm 0}
+  .results caption{padding-bottom:1mm}
+  .entry p,.entry ul{margin-top:1.5mm;margin-bottom:1.5mm}
   .foot{display:none}
 }

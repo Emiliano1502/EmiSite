@@ -27,6 +27,7 @@
   <a class="top-name" href="#">Emiliano Ruiz García</a>
   <nav aria-label="Sections">
     <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
     <a href="#education">Education</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
@@ -86,6 +87,40 @@
           <ul>
             <li>Helped build an educational website and web tools to support classes.</li>
           </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="block" aria-labelledby="h-pro">
+    <h2 id="h-pro">Projects</h2>
+    <div class="entries">
+      <article class="entry">
+        <p class="when"><time datetime="2026-11">Nov 2026</time></p>
+        <div>
+          <h3>Simulation of the self-checkout line at Walmart Toreo</h3>
+          <p class="where">Stochastic Simulation course, FES Acatlán. Two-person team project.</p>
+          <p>How many self-checkout machines and support staff does the store need to serve customers without queues and without paying for idle resources? We modeled the system in GPSS with four customer types (cash or card, with or without help), exponential arrivals, a Poisson distribution for the number of items and an empirical distribution for help time, and compared the current setup with two courses of action.</p>
+          <ul>
+            <li>I did all of the Blender work: modeling, sculpting and texturing with the node editor.</li>
+            <li>With help from AI, I wrote the script that turns the GPSS model into a Blender animation with real-time statistics.</li>
+          </ul>
+          <div class="table-wrap">
+            <table class="results">
+              <caption>Results for 500 simulated customers</caption>
+              <thead>
+                <tr><th scope="col">Scenario</th><th scope="col">Time in system</th><th scope="col">Waited for a machine</th><th scope="col">Machine use</th><th scope="col">Staff use</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Current: 8 machines, 2 staff</th><td>1.85 min</td><td>0%</td><td>20.4%</td><td>5.4%</td></tr>
+                <tr><th scope="row">5 machines, 2 staff</th><td>1.86 min</td><td>4.2%</td><td>32.6%</td><td>5.4%</td></tr>
+                <tr><th scope="row">8 machines, 1 staff</th><td>1.86 min</td><td>0%</td><td>20.6%</td><td>10.7%</td></tr>
+                <tr><th scope="row">5 machines, 1 staff</th><td>1.87 min</td><td>4.4%</td><td>32.9%</td><td>10.7%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>We recommended combining both courses of action: average time in the system goes up by just over a second, and three machines and one staff member are freed up.</p>
+          <p>Animation of the current setup: <a href="https://youtu.be/cXiwja5-hVE">youtu.be/cXiwja5-hVE</a></p>
         </div>
       </article>
     </div>
