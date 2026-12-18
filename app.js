@@ -1,6 +1,6 @@
-// Acceso directo al archivo personal
+// Acceso directo al archivo personal; la ruta sale de la semilla para que sirva también en en/
 if (location.hash === "#archivo-04") {
-  location.replace("archivo/inicio.html");
+  location.replace(document.getElementById("semilla").getAttribute("href"));
 }
 
 // Botón "Guardar como PDF": abre el diálogo de impresión con la hoja de estilo de impresión
@@ -49,12 +49,13 @@ if (printButton) printButton.addEventListener("click", () => window.print());
   const capRand = document.getElementById("caption-rand");
   let showingLcg = true;
 
+  // El texto alterno del botón vive en data-otro para no repetir cada idioma aquí
   toggle.addEventListener("click", () => {
     showingLcg = !showingLcg;
     draw(showingLcg ? lcgPairs : randomPairs());
     capLcg.hidden = !showingLcg;
     capRand.hidden = showingLcg;
     toggle.closest("figure").classList.toggle("random", !showingLcg);
-    toggle.textContent = showingLcg ? "Comparar con Math.random()" : "Volver al generador congruencial";
+    [toggle.textContent, toggle.dataset.otro] = [toggle.dataset.otro, toggle.textContent];
   });
 })();

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emiliano Ruiz García — Applied Mathematics, data and web development</title>
+<meta name="description" content="Applied Mathematics and Computing student at UNAM and Customer Office Strategy Intern at Walmart de México y Centroamérica. Python, statistical modeling and web development.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Emiliano Ruiz García">
+<meta property="og:description" content="Applied Mathematics and Computing at UNAM. I build an internal web application and support data governance at Walmart de México y Centroamérica.">
+<meta property="og:image" content="https://emiliano1502.github.io/EmiSite/assets/og.png">
+<meta property="og:url" content="https://emiliano1502.github.io/EmiSite/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emiliano1502.github.io/EmiSite/en/">
+<link rel="alternate" hreflang="es" href="https://emiliano1502.github.io/EmiSite/">
+<link rel="alternate" hreflang="en" href="https://emiliano1502.github.io/EmiSite/en/">
+<link rel="alternate" hreflang="x-default" href="https://emiliano1502.github.io/EmiSite/">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="../assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="top-name" href="#">Emiliano Ruiz García</a>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="lang" href="../" hreflang="es" lang="es">Español</a>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="name">
+    <div class="hero-text">
+      <h1 id="name">Emiliano Ruiz García</h1>
+      <p class="lede">I study Applied Mathematics and Computing at FES Acatlán, UNAM. Since August 2026 I have been a Customer Office Strategy Intern at Walmart de México y Centroamérica, where I build an internal web application and support the company's data governance and certification processes.</p>
+      <ul class="hero-links">
+        <li><a href="mailto:emii.programaton@gmail.com">emii.programaton@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/emiliano-ruiz-40907a275/">LinkedIn</a></li>
+        <li><a href="https://github.com/Emiliano1502">GitHub</a></li>
+        <li><button type="button" class="linklike" id="imprimir">Save as PDF</button></li>
+      </ul>
+    </div>
+
+    <figure class="lattice">
+      <svg id="plot" viewBox="0 0 300 300" role="img" aria-labelledby="plot-desc">
+        <desc id="plot-desc">Scatter plot of 256 consecutive pairs of computer-generated numbers.</desc>
+        <rect class="frame" x="0.5" y="0.5" width="299" height="299"/>
+        <g id="points"></g>
+        <a id="semilla" href="../archivo/inicio.html" tabindex="-1" aria-hidden="true"><circle cx="8" cy="290.8" r="11" fill="transparent"/></a>
+      </svg>
+      <figcaption>
+        <p id="caption-lcg">Each point is a consecutive pair (<var>x<sub>n</sub></var>, <var>x<sub>n+1</sub></var>) from the generator <var>x<sub>n+1</sub></var> = (9<var>x<sub>n</sub></var> + 1) mod 256. One at a time they look random, but together they fall on a handful of lines. My talk at FES Acatlán was about limits like this one.</p>
+        <p id="caption-rand" hidden>The same 256 pairs, now from <code>Math.random()</code>. No structure is visible at this scale, even though it is also a deterministic generator.</p>
+        <button type="button" id="toggle" class="linklike" data-otro="Back to the congruential generator">Compare with Math.random()</button>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section id="experience" class="block" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <div class="entries">
+      <article class="entry">
+        <p class="when"><time datetime="2026-08">Aug 2026</time> – present</p>
+        <div>
+          <h3>Customer Office Strategy Intern</h3>
+          <p class="where">Walmart de México y Centroamérica, Mexico City</p>
+          <ul>
+            <li>I am building an internal web application: a Python server running on Uvicorn and a front end in JavaScript, HTML and Tailwind CSS.</li>
+            <li>I use the company's internal AI tools as part of my design and programming work.</li>
+            <li>I follow up on the organization's data governance and certification steps.</li>
+            <li>I present the project's progress to people from different areas.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="when">2021 – 2023</p>
+        <div>
+          <h3>Teaching assistant</h3>
+          <p class="where">Preparatoria Oficial Anexa a la Normal de Cuautitlán Izcalli (high school)</p>
+          <ul>
+            <li>Helped build an educational website and web tools to support classes.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="talks" class="block" aria-labelledby="h-talks">
+    <h2 id="h-talks">Talks</h2>
+    <div class="entries">
+      <article class="entry">
+        <p class="when"><time datetime="2026-02">Feb 2026</time></p>
+        <div>
+          <h3>The illusion of chance: the limits of computational randomness</h3>
+          <p class="where">Advanced Mathematics and Applications Seminar, FES Acatlán, UNAM. Given in Spanish as <i lang="es">La ilusión del azar: límites del aleatorismo computacional</i>.</p>
+          <p>I explained how pseudorandom numbers are generated, why they are deterministic, and what that means when they are used in simulation and statistical modeling. The figure above is one of the examples I showed.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" class="block" aria-labelledby="h-edu">
+    <h2 id="h-edu">Education</h2>
+    <div class="entries">
+      <article class="entry">
+        <p class="when">2023 – 2027</p>
+        <div>
+          <h3>Bachelor's degree in Applied Mathematics and Computing</h3>
+          <p class="where">FES Acatlán, National Autonomous University of Mexico (UNAM). Expected graduation in August 2027.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="when"><time datetime="2026-06">Jun 2026</time></p>
+        <div>
+          <h3>Regression Modeling in Practice</h3>
+          <p class="where">Wesleyan University, online</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="when"><time datetime="2026-03">Mar 2026</time></p>
+        <div>
+          <h3>Programming for Everybody (Getting Started with Python)</h3>
+          <p class="where">University of Michigan, online</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="when">Additional</p>
+        <div>
+          <h3>Explorations into Mindfulness</h3>
+          <p class="where">IBM</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="block" aria-labelledby="h-skills">
+    <h2 id="h-skills">Skills</h2>
+    <dl class="skills">
+      <div><dt>Data and statistics</dt><dd>Python, SAS, Microsoft Excel. Statistical modeling, linear and logistic regression.</dd></div>
+      <div><dt>Web development</dt><dd>HTML, CSS, Tailwind CSS, JavaScript, Python with Uvicorn.</dd></div>
+      <div><dt>Processes and tools</dt><dd>Git and GitHub, data governance and certification, internal AI tools.</dd></div>
+      <div><dt>Languages</dt><dd>Spanish, native. English, C2 Proficient, EF SET 71/100, July 2026 (<a href="https://cert.efset.org/en/zw7cRs">see certificate</a>). Japanese, basic.</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="block contact" aria-labelledby="h-con">
+    <h2 id="h-con">Contact</h2>
+    <div>
+      <p>I live in Cuautitlán Izcalli, State of Mexico. Email is the fastest way to reach me.</p>
+      <p class="mail"><a href="mailto:emii.programaton@gmail.com">emii.programaton@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/emiliano-ruiz-40907a275/">linkedin.com/in/emiliano-ruiz-40907a275</a><br><a href="https://github.com/Emiliano1502">github.com/Emiliano1502</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Emiliano Ruiz García, 2026</p>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

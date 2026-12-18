@@ -9,8 +9,14 @@
 <meta property="og:title" content="Emiliano Ruiz García">
 <meta property="og:description" content="Matemáticas Aplicadas y Computación en la UNAM. Desarrollo una aplicación web interna y apoyo la gobernanza de datos en Walmart de México y Centroamérica.">
 <meta property="og:image" content="https://emiliano1502.github.io/EmiSite/assets/og.png">
+<meta property="og:url" content="https://emiliano1502.github.io/EmiSite/">
 <meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://emiliano1502.github.io/EmiSite/">
+<link rel="alternate" hreflang="es" href="https://emiliano1502.github.io/EmiSite/">
+<link rel="alternate" hreflang="en" href="https://emiliano1502.github.io/EmiSite/en/">
+<link rel="alternate" hreflang="x-default" href="https://emiliano1502.github.io/EmiSite/">
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -25,6 +31,7 @@
     <a href="#habilidades">Habilidades</a>
     <a href="#contacto">Contacto</a>
   </nav>
+  <a class="lang" href="en/" hreflang="en" lang="en">English</a>
 </header>
 
 <main>
@@ -50,7 +57,7 @@
       <figcaption>
         <p id="caption-lcg">Cada punto es un par consecutivo (<var>x<sub>n</sub></var>, <var>x<sub>n+1</sub></var>) del generador <var>x<sub>n+1</sub></var> = (9<var>x<sub>n</sub></var> + 1) mod 256. Parecen aleatorios uno por uno, pero juntos caen sobre unas cuantas rectas. De esos límites trató mi ponencia en la FES Acatlán.</p>
         <p id="caption-rand" hidden>Los mismos 256 pares, ahora con <code>Math.random()</code>. Sin una estructura visible a esta escala, aunque también es un generador determinista.</p>
-        <button type="button" id="toggle" class="linklike">Comparar con Math.random()</button>
+        <button type="button" id="toggle" class="linklike" data-otro="Volver al generador congruencial">Comparar con Math.random()</button>
       </figcaption>
     </figure>
   </section>
