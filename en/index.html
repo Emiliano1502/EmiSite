@@ -96,6 +96,18 @@
     <h2 id="h-pro">Projects</h2>
     <div class="entries">
       <article class="entry">
+        <p class="when"><time datetime="2026-12">Dec 2026</time></p>
+        <div>
+          <h3>Random number generation: examples, algorithms and applications</h3>
+          <p class="where">Presentation at FES Acatlán, UNAM</p>
+          <p>A follow-up to my talk: pseudorandom numbers come from deterministic algorithms, so they can be predicted. I showed this with two examples.</p>
+          <ul>
+            <li>Shiny Pokémon: a Pokémon is shiny when the XOR of the trainer ID, the secret ID and the two halves of its 32-bit PID is less than 8, which gives a 1/8192 chance per encounter. I paired it with a simulation.</li>
+            <li>Mersenne Twister, Python's default generator, with a period of 2<sup>19937</sup>&nbsp;−&nbsp;1: a function that builds passwords with <code>random.Random(seed)</code> returns the same password every time it gets the same seed. That is why passwords need a cryptographic generator.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="entry">
         <p class="when"><time datetime="2026-11">Nov 2026</time></p>
         <div>
           <h3>Simulation of the self-checkout line at Walmart Toreo</h3>
