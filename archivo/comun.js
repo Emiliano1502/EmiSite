@@ -76,7 +76,7 @@ function escribirLateral() {
   var h = '';
   h += '<table width="100%" cellpadding="5" cellspacing="0" border="0">';
   h += '<tr><td align="center"><font face="Times New Roman" size="4" color="#99FF66"><b>Owner</b></font></td></tr>';
-  h += '<tr><td align="center"><img src="img/marill.gif" width="90" height="90" alt="Marill"></td></tr>';
+  h += '<tr><td align="center"><img src="img/marill-owner.gif" width="90" height="90" alt="Marill"></td></tr>';
   h += '<tr><td><font face="Verdana, Arial" size="2" color="#FFFFFF">';
   h += '<b><font color="#FFFF66">Nombre:</font></b> Emi<br>';
   h += '<b><font color="#FFFF66">Desde:</font></b> M&eacute;xico<br>';
