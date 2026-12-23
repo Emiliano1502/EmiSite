@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS visitas (id TEXT PRIMARY KEY, total INTEGER NOT NULL);
+INSERT OR IGNORE INTO visitas (id, total) VALUES ('archivo', 0);

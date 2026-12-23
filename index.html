@@ -98,13 +98,10 @@
       <article class="entry">
         <p class="when"><time datetime="2026-12">Dic 2026</time></p>
         <div>
-          <h3>Generación de números aleatorios: ejemplos, algoritmos y aplicaciones</h3>
-          <p class="where">Presentación en la FES Acatlán, UNAM</p>
-          <p>Continúa el tema de mi ponencia: los números pseudoaleatorios salen de algoritmos deterministas y, por lo tanto, se pueden predecir. Lo mostré con dos ejemplos.</p>
-          <ul>
-            <li>Pokémon shiny: un Pokémon es shiny cuando el XOR del ID de entrenador, el ID secreto y las dos mitades de su PID de 32 bits es menor que 8, lo que da una probabilidad de 1/8192 por encuentro. Lo acompañé con una simulación.</li>
-            <li>Mersenne Twister, el generador por defecto de Python, con periodo 2<sup>19937</sup>&nbsp;−&nbsp;1: una función que arma contraseñas con <code>random.Random(semilla)</code> devuelve la misma contraseña cada vez que recibe la misma semilla. Por eso las contraseñas necesitan un generador criptográfico.</li>
-          </ul>
+          <h3>Selección de subdatos en regresión lineal</h3>
+          <p class="where">Proyecto Integrador IMAC</p>
+          <p>Un experimento factorial 4 × 2 que mide el tiempo y la memoria de un flujo de regresión lineal en Python, con el conjunto de datos <i lang="en">Gas sensor array under dynamic gas mixtures</i> de la UCI. Compara cuatro formas de elegir los datos (todos los datos, muestreo aleatorio simple, IBOSS y un refinamiento D-óptimo voraz que parte de IBOSS) y dos formas de procesarlos con pandas (tradicional y optimizada). Cada combinación se repite 25 veces en dos computadoras y se analiza con ANOVA.</p>
+          <p>Código: <a href="https://github.com/Emiliano1502/ProyectoIMAC">github.com/Emiliano1502/ProyectoIMAC</a></p>
         </div>
       </article>
       <article class="entry">
@@ -131,27 +128,10 @@
               </tbody>
             </table>
           </div>
-          <svg class="chart" viewBox="0 0 560 228" role="img" aria-label="Uso de cajas y del personal en los cuatro escenarios. Las cajas pasan de cerca de 20 % a 33 % con 5 cajas; el personal, de 5.4 % a 10.7 % con una persona.">
-            <rect x="190" y="6" width="10" height="10" class="c-a"/><text x="206" y="15">Uso de cajas</text>
-            <rect x="360" y="6" width="10" height="10" class="c-b"/><text x="376" y="15">Uso del personal</text>
-            <line x1="190.0" y1="30" x2="190.0" y2="200" class="c-grid"/><text x="190.0" y="216" text-anchor="middle" class="c-tick">0 %</text>
-            <line x1="275.0" y1="30" x2="275.0" y2="200" class="c-grid"/><text x="275.0" y="216" text-anchor="middle" class="c-tick">10 %</text>
-            <line x1="360.0" y1="30" x2="360.0" y2="200" class="c-grid"/><text x="360.0" y="216" text-anchor="middle" class="c-tick">20 %</text>
-            <line x1="445.0" y1="30" x2="445.0" y2="200" class="c-grid"/><text x="445.0" y="216" text-anchor="middle" class="c-tick">30 %</text>
-            <line x1="530.0" y1="30" x2="530.0" y2="200" class="c-grid"/><text x="530.0" y="216" text-anchor="middle" class="c-tick">40 %</text>
-            <text x="180" y="53" text-anchor="end">Actual: 8 cajas, 2 personas</text>
-            <rect x="190" y="36" width="173.4" height="12" class="c-a"/><text x="368.4" y="46" class="c-val">20.4 %</text>
-            <rect x="190" y="50" width="45.9" height="12" class="c-b"/><text x="240.9" y="60" class="c-val">5.4 %</text>
-            <text x="180" y="95" text-anchor="end">5 cajas, 2 personas</text>
-            <rect x="190" y="78" width="277.1" height="12" class="c-a"/><text x="472.1" y="88" class="c-val">32.6 %</text>
-            <rect x="190" y="92" width="45.9" height="12" class="c-b"/><text x="240.9" y="102" class="c-val">5.4 %</text>
-            <text x="180" y="137" text-anchor="end">8 cajas, 1 persona</text>
-            <rect x="190" y="120" width="175.1" height="12" class="c-a"/><text x="370.1" y="130" class="c-val">20.6 %</text>
-            <rect x="190" y="134" width="90.9" height="12" class="c-b"/><text x="285.9" y="144" class="c-val">10.7 %</text>
-            <text x="180" y="179" text-anchor="end">5 cajas, 1 persona</text>
-            <rect x="190" y="162" width="279.6" height="12" class="c-a"/><text x="474.6" y="172" class="c-val">32.9 %</text>
-            <rect x="190" y="176" width="90.9" height="12" class="c-b"/><text x="285.9" y="186" class="c-val">10.7 %</text>
-            </svg>
+          <figure class="shot">
+            <img src="assets/autocobro.jpg" width="1200" height="550" loading="lazy" alt="Escena de Blender con las ocho cajas de autocobro, clientes y personal, y un tablero abajo con el tiempo simulado, la fila, las cajas ocupadas y los clientes atendidos.">
+            <figcaption>La escena en Blender. El tablero de abajo muestra en tiempo real lo que va pasando en el modelo de GPSS.</figcaption>
+          </figure>
           <p>Recomendamos combinar ambos cursos de acción: el tiempo promedio en el sistema sube poco más de un segundo y se liberan tres cajas y una persona.</p>
           <p>Animación del caso actual: <a href="https://youtu.be/cXiwja5-hVE">youtu.be/cXiwja5-hVE</a></p>
         </div>
@@ -163,11 +143,16 @@
     <h2 id="h-pon">Ponencias</h2>
     <div class="entries">
       <article class="entry">
-        <p class="when"><time datetime="2026-02">Feb 2026</time></p>
+        <p class="when"><time datetime="2026-02">Feb</time> y <time datetime="2026-12">dic 2026</time></p>
         <div>
           <h3>La ilusión del azar: límites del aleatorismo computacional</h3>
           <p class="where">Seminario de Matemáticas Avanzadas y sus Aplicaciones, FES Acatlán, UNAM</p>
           <p>Expliqué cómo se generan los números pseudoaleatorios, por qué son deterministas y qué implica usarlos en simulación y modelado estadístico. La figura de arriba es uno de los ejemplos que mostré.</p>
+          <p class="seguimiento">En diciembre lo continué con la presentación <i>Generación de números aleatorios: ejemplos, algoritmos y aplicaciones</i>, en la FES Acatlán. Mostré con dos ejemplos que, como salen de algoritmos deterministas, estos números se pueden predecir:</p>
+          <ul>
+            <li>Pokémon shiny: un Pokémon es shiny cuando el XOR del ID de entrenador, el ID secreto y las dos mitades de su PID de 32 bits es menor que 8, lo que da una probabilidad de 1/8192 por encuentro. Lo acompañé con una simulación.</li>
+            <li>Mersenne Twister, el generador por defecto de Python, con periodo 2<sup>19937</sup>&nbsp;−&nbsp;1: una función que arma contraseñas con <code>random.Random(semilla)</code> devuelve la misma contraseña cada vez que recibe la misma semilla. Por eso las contraseñas necesitan un generador criptográfico.</li>
+          </ul>
         </div>
       </article>
     </div>

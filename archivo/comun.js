@@ -32,12 +32,22 @@ function guardarCookie(nombre, valor) {
 
 document.write('<link rel="alternate" type="application/rss+xml" title="EMI\'S WORLD" href="rss.xml">');
 
+/* Contador de todas las visitas: un Worker de Cloudflare (ver
+   herramientas/contador/LEEME.md). Mientras CONTADOR este vacio, o si el
+   Worker no responde, se usa el contador de cookies de esta compu. */
+var CONTADOR = '';
+
 var visitas = parseInt(leerCookie('emiVisitas'), 10);
 if (isNaN(visitas)) visitas = 0;
-if (location.pathname.indexOf('inicio.html') != -1 && leerCookie('emiSesion') != 'si') {
+var esVisitaNueva = location.pathname.indexOf('inicio.html') != -1 && leerCookie('emiSesion') != 'si';
+if (esVisitaNueva) {
   visitas = visitas + 1;
   guardarCookie('emiVisitas', String(visitas));
   document.cookie = 'emiSesion=si; path=/'; /* cookie de sesion: una visita por ventana */
+}
+var esEntrada = /\/archivo\/(index\.html)?$/.test(location.pathname);
+if (CONTADOR && !esEntrada) {
+  document.write('<script language="JavaScript" type="text/javascript" src="' + CONTADOR + (esVisitaNueva ? '/contar' : '/ver') + '"><\/script>');
 }
 
 /* ---------- Menu de la izquierda ---------- */
@@ -47,7 +57,7 @@ var PAGINAS = [
   ['sobre-mi.html', 'Sobre m&iacute;'],
   ['marill.html',   'Mi Pok&eacute;mon favorito'],
   ['visitas.html',  'Libro de visitas'],
-  ['enlaces.html',  'Enlaces']
+  ['enlaces.html',  'Mi bot&oacute;n']
 ];
 
 function escribirMenu(actual) {
@@ -66,8 +76,12 @@ function escribirMenu(actual) {
   h += '<tr><td align="center"><br><img src="img/burbujas.gif" width="32" height="96" alt=""><img src="img/burbujas.gif" width="32" height="96" alt="" hspace="14"><img src="img/burbujas.gif" width="32" height="96" alt=""></td></tr>';
   h += '<tr><td align="center"><hr size="2" noshade color="#000033"></td></tr>';
   h += '<tr><td align="center"><font face="Times New Roman" size="3" color="#FFFF66"><b>Eres el visitante</b></font><br><br>';
-  h += numeroEnGifs(visitas, 6);
-  h += '<br><br><font face="Verdana, Arial" size="1" color="#CCDDFF">(contado en esta compu)</font></td></tr>';
+  if (typeof VISITAS_TOTAL == 'number') {
+    h += numeroEnGifs(VISITAS_TOTAL, 6) + '</td></tr>';
+  } else {
+    h += numeroEnGifs(visitas, 6);
+    h += '<br><br><font face="Verdana, Arial" size="1" color="#CCDDFF">(contado en esta compu)</font></td></tr>';
+  }
   h += '</table>';
   document.write(h);
 }

@@ -9,10 +9,12 @@
    ========================================================== */
 
 var DATOS = [
-  /* EJEMPLOS: reemplazalos por tus propios datos */
-  "Marill es el Pok&eacute;mon n&uacute;mero 183 de la Pok&eacute;dex Nacional y apareci&oacute; por primera vez en Pok&eacute;mon Oro y Plata.",
-  "En Pok&eacute;mon Oro y Plata la probabilidad de que un Pok&eacute;mon salvaje sea shiny es de 1 entre 8192.",
-  "El n&uacute;mero 0.999... (con nueves infinitos) es exactamente igual a 1."
+  "Un Pok&eacute;mon es shiny cuando el XOR del ID de entrenador, el ID secreto y las dos mitades de su PID es menor que 8. Por eso la probabilidad es de 1 entre 8192.",
+  "El Mersenne Twister, el generador de n&uacute;meros aleatorios de Python, tarda 2<sup>19937</sup> &minus; 1 n&uacute;meros en repetirse. Aun as&iacute;, si conoces la semilla puedes predecir todos.",
+  "La figura de la portada sale de x<sub>n+1</sub> = (9x<sub>n</sub> + 1) mod 256: un generador que parece azar, pero si dibujas sus pares consecutivos caen sobre unas cuantas rectas.",
+  "En la simulaci&oacute;n del autocobro, quitar 3 cajas y una persona de apoyo solo sube el tiempo promedio de cada cliente poco m&aacute;s de un segundo.",
+  "IBOSS elige los datos con los valores m&aacute;s extremos de cada variable, porque son los que m&aacute;s informaci&oacute;n dan para estimar una regresi&oacute;n lineal.",
+  "Azumarill puede tener la habilidad Potencia, que duplica su Ataque. Por eso pega tan fuerte aunque se vea tierno."
 ];
 
 function escribirDato() {

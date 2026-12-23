@@ -30,7 +30,9 @@ entrada({
   id: "2026-12-18",
   fecha: "2026-12-18",
   titulo: "Finalizaci&oacute;n de la p&aacute;gina",
-  escuchando: "",
+  jugando: "Final Fantasy VII Remake",
+  leyendo: "Cuando Hitler rob&oacute; el conejo rosa, de Judith Kerr",
+  escuchando: "Aztl&aacute;n, de Zo&eacute;",
   categorias: ["Este sitio"],
   texto: "<p>Finalmente acab&eacute; de programar esta p&aacute;gina. Fue muy divertido y creo que seguir&eacute; con ella. S&eacute; que no es nada profesional, pero aun as&iacute; me ha gustado expresarme mejor aqu&iacute;.</p>"
 });

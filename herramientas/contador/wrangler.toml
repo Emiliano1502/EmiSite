@@ -1,0 +1,11 @@
+name = "emi-contador"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITIO = "https://emiliano1502.github.io/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "emi-contador"
+database_id = "PEGA-AQUI-EL-ID-DE-LA-BASE"
