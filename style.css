@@ -97,6 +97,11 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
 .results tbody th{white-space:nowrap}
 .results td{text-align:right;white-space:nowrap}
 .results tbody tr:last-child th{font-weight:650}
+.chart{display:block;width:100%;max-width:calc(var(--measure) + 6ch);height:auto;margin:1.2em 0;font-size:13px;fill:var(--ink)}
+.chart .c-a{fill:var(--pen)}
+.chart .c-b{fill:var(--muted)}
+.chart .c-grid{stroke:var(--rule);stroke-width:1}
+.chart .c-tick,.chart .c-val{fill:var(--muted);font-size:11px}
 
 
 .skills{margin:0;display:grid;gap:18px}
@@ -144,7 +149,7 @@ main{max-width:1120px;margin:0 auto;padding:0 var(--gutter)}
   @page{margin:12mm 15mm}
   :root{--date-col:5.5rem}
   body{font-size:9.5pt;line-height:1.3}
-  .top,.hero-links,.lattice,.foot,#ponencias .entry p:last-child,#talks .entry p:last-child{display:none}
+  .top,.hero-links,.lattice,.foot,.chart,#ponencias .entry p:last-child,#talks .entry p:last-child{display:none}
   main{padding:0}
   .hero{display:block;padding:0 0 4mm}
   .hero h1{font-size:22pt;max-width:none;margin-bottom:2mm}

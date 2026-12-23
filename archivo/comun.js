@@ -4,6 +4,16 @@
    JavaScript 1.3 / ECMAScript 3 (Netscape 4.7, IE 5).
    ========================================================== */
 
+var CORREO = 'emii.programaton@gmail.com';
+
+var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
+             'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+
+function fechaBonita(iso) {
+  var p = iso.split('-');
+  return parseInt(p[2], 10) + ' de ' + MESES[parseInt(p[1], 10) - 1] + ' de ' + p[0];
+}
+
 /* ---------- Cookies (contador de visitas) ---------- */
 function leerCookie(nombre) {
   var partes = document.cookie.split('; ');
@@ -36,7 +46,8 @@ var PAGINAS = [
   ['bitacora.html', 'Diario'],
   ['sobre-mi.html', 'Sobre m&iacute;'],
   ['marill.html',   'Mi Pok&eacute;mon favorito'],
-  ['visitas.html',  'Libro de visitas']
+  ['visitas.html',  'Libro de visitas'],
+  ['enlaces.html',  'Enlaces']
 ];
 
 function escribirMenu(actual) {
@@ -169,7 +180,9 @@ function escribirPie() {
   var h = '';
   h += '<font face="Verdana, Arial" size="1" color="#FFFFFF">';
   h += 'Mejor visto en 800x600 con Internet Explorer 5 o Netscape Navigator 4<br>';
-  h += '&Uacute;ltima actualizaci&oacute;n: ' + document.lastModified + '<br>';
+  if (typeof ENTRADAS != 'undefined' && ENTRADAS.length) {
+    h += '&Uacute;ltima actualizaci&oacute;n: ' + fechaBonita(ENTRADAS[0].fecha) + '<br>';
+  }
   h += '&copy; Emi &middot; Hecho a mano, sin programas raros &middot; <a href="../index.html">Volver a la portada</a>';
   h += '</font>';
   document.write(h);

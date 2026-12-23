@@ -65,6 +65,7 @@
 <table cellpadding="4" cellspacing="0" border="0" width="100%">
 <tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>T&iacute;tulo</b></font><br><input type="text" name="titulo" size="40"></td></tr>
 <tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Fecha</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(a&ntilde;o-mes-d&iacute;a)</font><br><input type="text" name="fecha" size="12"></td></tr>
+<tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Ahora mismo</b></font><br><font face="Verdana, Arial" size="1" color="#CCDDFF">Lo que pongas aqu&iacute; sale en el cuadro <b>Ahora mismo</b> de la columna derecha, en todas las p&aacute;ginas, hasta que otra entrada lo cambie. Si lo dejas vac&iacute;o se queda lo de la entrada anterior. Ej. Jugando: Pok&eacute;mon Cristal.</font></td></tr>
 <tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Jugando</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(opcional)</font><br><input type="text" name="jugando" size="40"></td></tr>
 <tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Leyendo</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(opcional)</font><br><input type="text" name="leyendo" size="40"></td></tr>
 <tr><td><font face="Verdana, Arial" size="2" color="#FFFF66"><b>Escuchando</b></font> <font face="Verdana, Arial" size="1" color="#CCDDFF">(opcional)</font><br><input type="text" name="escuchando" size="40"></td></tr>
@@ -129,7 +130,7 @@ function generar() {
   c += '  titulo: "' + paraJS(e.titulo) + '",\n';
   if (e.jugando) c += '  jugando: "' + paraJS(e.jugando) + '",\n';
   if (e.leyendo) c += '  leyendo: "' + paraJS(e.leyendo) + '",\n';
-  c += '  escuchando: "' + paraJS(e.escuchando) + '",\n';
+  if (e.escuchando) c += '  escuchando: "' + paraJS(e.escuchando) + '",\n';
   if (e.categorias.length) {
     c += '  categorias: [';
     for (var i = 0; i < e.categorias.length; i++) c += (i > 0 ? ', ' : '') + '"' + paraJS(e.categorias[i]) + '"';

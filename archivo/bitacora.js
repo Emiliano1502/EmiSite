@@ -3,14 +3,7 @@
    Dibuja las entradas de entradas.js con document.write.
    ========================================================== */
 
-var MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
-             'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 var POR_PAGINA = 5;
-
-function fechaBonita(iso) {
-  var p = iso.split('-');
-  return parseInt(p[2], 10) + ' de ' + MESES[parseInt(p[1], 10) - 1] + ' de ' + p[0];
-}
 
 function parametro(nombre) {
   var q = location.search.substring(1).split('&');
@@ -29,6 +22,16 @@ function enlaceCategoria(c) {
 function nombreMes(am) {
   var p = am.split('-');
   return MESES[parseInt(p[1], 10) - 1] + ' ' + p[0];
+}
+
+/* El titulo trae entidades (&oacute;); el navegador las convierte en
+   letras y luego se codifican en UTF-8 para que el acento llegue bien
+   al correo (escape() las mandaria en Latin-1 y saldrian mal). */
+function enlaceComentar(e) {
+  var d = document.createElement('div');
+  d.innerHTML = e.titulo;
+  var titulo = d.innerText || d.textContent || '';
+  return 'mailto:' + CORREO + '?subject=' + encodeURIComponent('Comentario: ' + titulo);
 }
 
 function htmlEntrada(e, esNueva) {
@@ -53,6 +56,7 @@ function htmlEntrada(e, esNueva) {
     h += '<table cellpadding="4" cellspacing="0" border="1" bordercolor="#6699FF" bgcolor="#000066"><tr><td>';
     h += '<font face="Verdana, Arial" size="1" color="#CCDDFF">' + datos.join('<br>') + '</font></td></tr></table>';
   }
+  h += '<p align="right"><font face="Verdana, Arial" size="1"><a href="' + enlaceComentar(e) + '">Comentar esta entrada</a></font></p>';
   h += '</td></tr></table>';
   h += '<center><img src="img/separador.gif" width="370" height="12" alt=""></center>';
   return h;
