@@ -1,0 +1,14 @@
+/* BAHIA EMI :: CSS1 (mas los colores de barra de IE 5.5) */
+body {
+  font-family: Verdana, Arial, sans-serif;
+  scrollbar-base-color: #006666;
+  scrollbar-arrow-color: #99FFFF;
+  scrollbar-face-color: #008080;
+  scrollbar-highlight-color: #33CCCC;
+  scrollbar-shadow-color: #003333;
+}
+a:link, a:visited { text-decoration: underline; }
+a:hover { color: #99FFFF; }
+a.burbuja:link, a.burbuja:visited { text-decoration: none; color: #FFFFFF; }
+.dialogo { border: 6px double #FFFFFF; background: #000044; }
+input, select, textarea { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
